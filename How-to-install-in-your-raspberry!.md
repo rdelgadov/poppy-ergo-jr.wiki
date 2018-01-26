@@ -12,6 +12,8 @@ After that, if it code is not merged in the main repository you will have to clo
 
 That is all with this repository now you have to do the same step with my repository of pypot because it use aruco opencv so go again to `~/miniconda/lib/python2.7/site-packages`, rename the folder `pypot` and finally do a symlink with `ln -s path_where_you_clone_pypot_repo/pypot pypot`. 
 
+The last step is change the branch of poppy_ergo_jr and pypot. Pypot branch to use the new primitives is aruco_marker branch and in poppy_ergo_jr depends of the poppy_ergo_jr, if use the lamp, the will need to change tag_follower branch and if use the gripper, you will need to change to tag_follower_gripper branch.
+
 And we finish! now reboot the raspberry using `sudo shutdown -r now`, wait to start the web service and try the new primitives!.
 
 
