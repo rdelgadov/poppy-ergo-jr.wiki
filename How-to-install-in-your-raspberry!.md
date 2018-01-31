@@ -14,4 +14,4 @@ That is all with this repository now you have to do the same step with my reposi
 
 The last step is change the branch of poppy_ergo_jr and pypot. Pypot branch to use the new primitives is aruco_marker branch and in poppy_ergo_jr depends of the poppy_ergo_jr, if use the lamp, the will need to change tag_follower branch and if use the gripper, you will need to change to tag_follower_gripper branch.
 
-And we finish the installation! now reboot the raspberry using `sudo shutdown -r now`, go to PAGE to work well with camera.
+And we finish the installation! now reboot the raspberry using `sudo shutdown -r now`, go to [came rapage](https://github.com/rdelgadov/poppy-ergo-jr/wiki/Camera-Calibration-and-ArUco-Markers) to setup your poppy camera.
