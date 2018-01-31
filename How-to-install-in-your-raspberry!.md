@@ -14,15 +14,4 @@ That is all with this repository now you have to do the same step with my reposi
 
 The last step is change the branch of poppy_ergo_jr and pypot. Pypot branch to use the new primitives is aruco_marker branch and in poppy_ergo_jr depends of the poppy_ergo_jr, if use the lamp, the will need to change tag_follower branch and if use the gripper, you will need to change to tag_follower_gripper branch.
 
-And we finish the installation! now reboot the raspberry using `sudo shutdown -r now`, wait to start the web service and print the following markers:
-
-Marker 1:
-
-![Marker 1 from DICT6x6](https://i.imgur.com/e59xjxf.png)
-
-Marker 2:
-
-![Maker 2 from DICT6x6](https://i.imgur.com/Cd3Pn7z.png)
-
-To work well with the primitive you have to print the markers with size 17cm. It's to important the size because is used to estimate the pose of the marker.
-
+And we finish the installation! now reboot the raspberry using `sudo shutdown -r now`, go to PAGE to work well with camera.
